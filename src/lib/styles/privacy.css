@@ -1,0 +1,113 @@
+.privacy {
+  color-scheme: light dark;
+  font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  line-height: 1.8;
+  font-size: 16px;
+  background-color: #ffffff;
+  color: #222222;
+  overflow-wrap: break-word;
+  min-height: 100vh;
+}
+
+.privacy h1 {
+  font-size: 28px;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.privacy h2 {
+  font-size: 21px;
+  margin-top: 40px;
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #dddddd;
+}
+
+.privacy p {
+  margin: 12px 0;
+}
+
+.privacy ul {
+  padding-left: 24px;
+}
+
+.privacy li {
+  margin-bottom: 6px;
+}
+
+.privacy a {
+  color: #007aff;
+  text-decoration: none;
+}
+
+.privacy a:hover {
+  text-decoration: underline;
+}
+
+.privacy .effective-date {
+  color: #777777;
+  font-size: 14px;
+}
+
+.privacy .info-box {
+  background-color: #f5f5f7;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.privacy .top-bar {
+  margin-bottom: 24px;
+  font-size: 14px;
+}
+
+.privacy footer {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid #dddddd;
+  font-size: 14px;
+  color: #777777;
+}
+
+@media (prefers-color-scheme: dark) {
+  .privacy {
+    background-color: #121212;
+    color: #eeeeee;
+  }
+
+  .privacy h2,
+  .privacy footer {
+    border-color: #333333;
+  }
+
+  .privacy .info-box {
+    background-color: #222222;
+  }
+
+  .privacy .effective-date,
+  .privacy footer {
+    color: #aaaaaa;
+  }
+
+  .privacy a {
+    color: #64a8ff;
+  }
+}
+
+@media (max-width: 600px) {
+  .privacy {
+    padding: 24px 20px;
+    font-size: 15px;
+  }
+
+  .privacy h1 {
+    font-size: 24px;
+  }
+
+  .privacy h2 {
+    font-size: 19px;
+  }
+}

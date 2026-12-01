@@ -2,11 +2,18 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")" && pwd)"
-PORT="${PORT:-8080}"
+PORT="${PORT:-5173}"
 
 cd "$ROOT"
-echo "Local preview (GitHub Pages와 비슷한 경로):"
-echo "  http://localhost:${PORT}/nback/"
+
+if [[ ! -d node_modules ]]; then
+  echo "Installing dependencies (first run)..."
+  npm install
+fi
+
+echo "Local dev server:"
+echo "  앱 소개       http://localhost:${PORT}/nback/intro/"
+echo "  개인정보 처리 http://localhost:${PORT}/nback/"
 echo ""
 echo "종료: Ctrl+C"
-exec python3 -m http.server "$PORT"
+exec npm run dev -- --host --port "$PORT"
