@@ -12,6 +12,8 @@ const config = {
     }),
     paths: {
       base,
+      // 상대 href(../nback/)가 되면 /nback/nback/ 로 깨지므로 루트 기준 절대 경로 사용
+      relative: false,
     },
   },
 };

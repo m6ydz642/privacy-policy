@@ -1,6 +1,6 @@
 import { redirect } from '@sveltejs/kit';
-import { base } from '$app/paths';
+import { introPath } from '$lib/routes';
 
 export function load() {
-  redirect(302, `${base}/nback/intro/`);
+  redirect(302, introPath());
 }

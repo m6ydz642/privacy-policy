@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { base } from '$app/paths';
+  import { introPath } from '$lib/routes';
 
-  const introHref = `${base}/nback/intro/`;
+  const introHref = introPath();
 </script>
 
 <svelte:head>

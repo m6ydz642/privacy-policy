@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { base } from '$app/paths';
   import '$lib/styles/privacy.css';
+  import { introPath } from '$lib/routes';
 
-  const introHref = `${base}/nback/intro/`;
+  const introHref = introPath();
 </script>
 
 <svelte:head>
@@ -189,7 +189,7 @@
       <p>개인정보 보호 및 앱 이용에 관한 문의는 아래 이메일을 통해 접수할 수 있습니다.</p>
       <div class="info-box">
         <p><strong>앱 이름:</strong> N-Back</p>
-        <p><strong>개인정보 보호 담당자:</strong> 앱 개발자</p>
+        <p><strong>개인정보 보호 담당자:</strong> 김준영</p>
         <p><strong>개발자 이메일:</strong> rokadol53@gmail.com</p>
       </div>
     </section>

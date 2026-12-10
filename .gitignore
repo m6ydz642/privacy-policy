@@ -1,9 +1,50 @@
+# =============================================================================
+# Git에 반드시 올려야 하는 것 (SvelteKit — 이 목록은 무시하지 않음)
+# =============================================================================
+# · package.json, package-lock.json     — 의존성·스크립트 (npm ci / Actions 빌드)
+# · svelte.config.js, vite.config.ts, tsconfig.json
+# · src/                                — 라우트·컴포넌트·스타일
+# · static/                             — 빌드 시 그대로 복사되는 정적 파일 (이미지 등)
+# · scripts/                            — postbuild 등 빌드 보조
+# · .github/workflows/                  — GitHub Pages 배포
+# · app.html → src/app.html
+#
+# 아래는 생성물·로컬 전용이므로 커밋하지 않음
+# =============================================================================
+
+# 의존성
 node_modules
+
+# SvelteKit / Vite 빌드·캐시
 build
 .svelte-kit
-.DS_Store
+.vite
+
+# 환경 변수 (비밀키)
 .env
 .env.*
 !.env.example
+
+# Vite 설정 임시 파일
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# 로그·테스트·커버리지
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage
+
+# OS · 에디터 (선택)
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# 배포 산출물을 수동으로 올리지 않을 때 (build/ 와 동일)
+dist

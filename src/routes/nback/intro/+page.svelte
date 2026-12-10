@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { base } from '$app/paths';
   import '$lib/styles/landing.css';
+  import { privacyPath, screenshot } from '$lib/routes';
 
-  const img = (name: string) => `${base}/images/${name}`;
-  const privacyHref = `${base}/nback/`;
+  const privacyHref = privacyPath();
+  const img = screenshot;
 </script>
 
 <svelte:head>
