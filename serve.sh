@@ -12,8 +12,10 @@ if [[ ! -d node_modules ]]; then
 fi
 
 echo "Local dev server:"
-echo "  앱 소개       http://localhost:${PORT}/nback/intro/"
-echo "  개인정보 처리 http://localhost:${PORT}/nback/"
+echo "  앱 소개 (KO)  http://localhost:${PORT}/nback/intro/"
+echo "  앱 소개 (EN)  http://localhost:${PORT}/nback/intro/en/"
+echo "  개인정보 (KO) http://localhost:${PORT}/nback/"
+echo "  개인정보 (EN) http://localhost:${PORT}/nback/en/"
 echo ""
 echo "종료: Ctrl+C"
 exec npm run dev -- --host --port "$PORT"

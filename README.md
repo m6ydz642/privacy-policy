@@ -4,12 +4,13 @@ N-Back 앱 소개 및 개인정보 처리방침 사이트 (SvelteKit → GitHub 
 
 ## 페이지 URL (배포 후)
 
-| 페이지 | 경로 |
-|--------|------|
-| 앱 소개 | `https://m6ydz642.github.io/privacy-policy/nback/intro/` |
-| 개인정보 처리방침 | `https://m6ydz642.github.io/privacy-policy/nback/` |
+| 페이지 | 한국어 | English |
+|--------|--------|---------|
+| 앱 소개 | [/nback/intro/](https://m6ydz642.github.io/privacy-policy/nback/intro/) | [/nback/intro/en/](https://m6ydz642.github.io/privacy-policy/nback/intro/en/) |
+| 개인정보 처리방침 | [/nback/](https://m6ydz642.github.io/privacy-policy/nback/) | [/nback/en/](https://m6ydz642.github.io/privacy-policy/nback/en/) |
 
-루트(`/`)는 앱 소개(`/nback/intro/`)로 리다이렉트됩니다. 스토어·앱에 넣은 개인정보 URL `.../nback/` 은 그대로입니다.
+각 페이지 상단/네비에서 **English** / **한국어** 로 전환할 수 있습니다.  
+루트(`/`)는 한국어 앱 소개(`/nback/intro/`)로 리다이렉트됩니다. 스토어에 등록한 개인정보 URL `.../nback/` 은 한국어 버전입니다.
 
 ## 로컬 개발
 
@@ -24,8 +25,8 @@ npm install
 npm run dev
 ```
 
-- 앱 소개: http://localhost:5173/nback/intro/
-- 개인정보: http://localhost:5173/nback/
+- 앱 소개 (KO / EN): http://localhost:5173/nback/intro/ · http://localhost:5173/nback/intro/en/
+- 개인정보 (KO / EN): http://localhost:5173/nback/ · http://localhost:5173/nback/en/
 
 프로덕션과 동일한 base path로 미리보기:
 
@@ -57,8 +58,10 @@ npm run build && npm run preview
 ## 프로젝트 구조
 
 ```
-src/routes/nback/intro/+page.svelte  # 앱 소개
-src/routes/nback/+page.svelte        # 개인정보 처리방침
+src/lib/content/intro.ts, privacy.ts   # 한·영 문구
+src/lib/components/                    # IntroLanding, PrivacyDocument
+src/routes/nback/intro/ (+ en/)        # 앱 소개
+src/routes/nback/ (+ en/)              # 개인정보 처리방침
 static/nback/images/          # 스크린샷 (배포 경로: …/nback/images/)
 nback/privacy_policy.md       # 방침 참고용 원문 (Markdown)
 ```
